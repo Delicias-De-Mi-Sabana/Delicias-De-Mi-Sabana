@@ -1,0 +1,126 @@
+:root {
+  --fondo: #49bb10;
+  --verde: #79d67f;
+  --rosa: #ff9ccf;
+  --cian: #aeeef7;
+  --texto: #111;
+}
+
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fuente general en cursiva */
+body {
+  font-family: 'Dancing Script', cursive;
+  background: linear-gradient(180deg, #e8f6e9 0%, #d9ffd6 45%, #cfe8c8 100%);
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+  padding-top: 70px;
+  margin: 0;
+}
+
+/* Menú */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #1dcea2;
+  padding: 15px 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: rgb(0, 0, 0);
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: 600;
+  font-family: 'Dancing Script', cursive;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Títulos con fuente Lobster */
+h1, h2, footer p {
+  font-family: 'Lobster', cursive;
+  color: #642e7d;
+}
+
+/* Contenido */
+.card {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.logo img {
+  max-width: 180px;
+  margin-bottom: 20px;
+}
+
+/* Listas */
+.lista, section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista li, section ul li {
+  margin: 5px 0;
+  font-weight: 400;
+}
+
+/* Galería */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+  justify-items: center;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 220px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Botones */
+.button {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  background: #4caf50;
+  color: white;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Dancing Script', cursive;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #388e3c;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  padding: 15px;
+  background: #2e7d32;
+  color: white;
+}
